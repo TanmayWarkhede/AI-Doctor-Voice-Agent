@@ -1,0 +1,6 @@
+groq
+sounddevice
+soundfile
+numpy
+python-dotenv
+pyttsx3
